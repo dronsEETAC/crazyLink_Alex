@@ -110,6 +110,7 @@ There are two types of radios: **Crazyradio PA** and **Crazyradio 2.0**.
 
 - **For the Crazyradio 2.0**:
     - The only necessary step is to add the software. Press the radio button and insert the USB into the computer at the same time.
+      
       **Link**: https://github.com/bitcraze/crazyradio2-firmware/releases/tag/1.1
     - Download the file from the link above named:
             **crazyradio2-CRPA-emulation-[version].uf2**
